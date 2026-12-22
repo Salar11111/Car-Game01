@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>City Drive</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <canvas id="game"></canvas>
+    <div id="vignette"></div>
+    <div id="objective">
+      <span id="objective-kicker">Next pin</span>
+      <span id="distance">— m</span>
+    </div>
+    <div id="hud">
+      <div id="gear">N</div>
+      <div class="speed-block">
+        <div id="speed">0</div>
+        <div id="speed-unit">km/h</div>
+        <div id="speed-bar"><span id="speed-fill"></span></div>
+      </div>
+      <div id="meta">
+        <span id="score">Score 0</span>
+        <span id="surface" hidden>Sidewalk</span>
+      </div>
+    </div>
+    <canvas id="minimap" width="196" height="196"></canvas>
+    <div id="camera-name">Chase</div>
+    <div id="slide" hidden>Slide</div>
+    <div id="hint">W drive · S brake · A D steer · Space handbrake · C camera · R reset · Race left · Drift right</div>
+    <div id="webgl-error" hidden>
+      <strong>WebGL unavailable</strong>
+      <span>Enable hardware acceleration or use a browser with WebGL support.</span>
+    </div>
+    <div id="touch-controls" aria-label="Touch controls">
+      <div class="touch-pair">
+        <button type="button" data-control="KeyA" aria-label="Steer left">A</button>
+        <button type="button" data-control="KeyD" aria-label="Steer right">D</button>
+      </div>
+      <div class="touch-pair">
+        <button type="button" data-control="KeyS" aria-label="Brake">S</button>
+        <button type="button" data-control="KeyW" aria-label="Accelerate">W</button>
+      </div>
+      <button type="button" class="touch-action" data-control="Space" aria-label="Handbrake">Drift</button>
+    </div>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
